@@ -1,0 +1,24 @@
+{
+  "name": "attack-groups-enriched",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Attribution, motivations and targeting (regions, countries, industries) for every active MITRE ATT&CK threat group, as JSON, CSV and STIX 2.1.",
+  "homepage": "https://github.com/hellocyberlab/attack-groups-enriched",
+  "license": "MIT AND CC-BY-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "build:offline": "node scripts/build.mjs --offline"
+  },
+  "dataset": {
+    "curationUpdated": "2026-12-01",
+    "publisher": {
+      "name": "HC IntelLab",
+      "url": "https://hellocyberlab.io"
+    }
+  }
+}

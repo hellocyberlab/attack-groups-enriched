@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "ATT&CK Groups Enriched"
+type: dataset
+authors:
+  - name: "HC IntelLab"
+    website: "https://hellocyberlab.io"
+abstract: "Attribution, motivations and targeting (regions, countries, industries) for every active MITRE ATT&CK threat group, as JSON, CSV and STIX 2.1."
+keywords:
+  - cyber threat intelligence
+  - MITRE ATT&CK
+  - threat actors
+  - APT
+  - STIX
+license: CC-BY-4.0
+repository-code: "https://github.com/hellocyberlab/attack-groups-enriched"
+version: "1.0.0"
+date-released: "2026-12-01"

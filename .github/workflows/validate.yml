@@ -1,0 +1,40 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate curation
+        run: node scripts/validate.mjs
+
+      - name: ATT&CK release used by data/
+        id: attack
+        run: echo "version=$(node -p "require('./data/stats.json').attack_version")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: attack-${{ steps.attack.outputs.version }}
+
+      - name: Rebuild data/
+        run: node scripts/build.mjs --version ${{ steps.attack.outputs.version }}
+
+      - name: data/ matches the curation
+        run: |
+          if ! git diff --exit-code -- data README.md; then
+            echo "::error::data/ or README.md is out of date. Run 'node scripts/build.mjs' and commit the result."
+            exit 1
+          fi

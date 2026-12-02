@@ -1,0 +1,43 @@
+name: ATT&CK release check
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild on the latest ATT&CK release
+        id: build
+        run: |
+          node scripts/build.mjs | tee build.log
+          echo "version=$(node -p "require('./data/stats.json').attack_version")" >> "$GITHUB_OUTPUT"
+          echo "missing=$(node -p "require('./data/stats.json').missing.join(', ') || 'none'")" >> "$GITHUB_OUTPUT"
+          echo "stale=$(node -p "require('./data/stats.json').stale_curation.join(', ') || 'none'")" >> "$GITHUB_OUTPUT"
+          rm build.log
+
+      - name: Open a pull request when the data changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: attack-release/${{ steps.build.outputs.version }}
+          commit-message: "data: rebuild on ATT&CK ${{ steps.build.outputs.version }}"
+          title: "ATT&CK ${{ steps.build.outputs.version }}: rebuild data"
+          labels: attack-release
+          body: |
+            Rebuilt `data/` on MITRE ATT&CK **${{ steps.build.outputs.version }}**.
+
+            - Groups with no curated line yet (add them to `curation/threat-groups.json`): **${{ steps.build.outputs.missing }}**
+            - Curated groups no longer active in ATT&CK (remove them): **${{ steps.build.outputs.stale }}**
+
+            After merging: bump the version in `package.json`, `CITATION.cff` and `CHANGELOG.md`, then tag a release.

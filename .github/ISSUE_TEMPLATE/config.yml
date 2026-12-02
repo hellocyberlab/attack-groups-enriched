@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/hellocyberlab/attack-groups-enriched/discussions
+    about: Ask how to use the data or discuss an attribution
+  - name: HC IntelLab
+    url: https://hellocyberlab.io/?utm_source=github&utm_medium=issues&utm_campaign=attack-groups-enriched
+    about: Explore these groups with your own notes in the HC IntelLab notebook

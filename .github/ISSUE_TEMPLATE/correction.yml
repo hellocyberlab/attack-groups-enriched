@@ -1,0 +1,33 @@
+name: Correction
+description: A field for a group is wrong or out of date
+title: "[Correction] G____: "
+labels: ["correction"]
+body:
+  - type: input
+    id: group
+    attributes:
+      label: Group ID
+      placeholder: G0007
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field
+      multiple: true
+      options: [origin, motivations, regions, countries, industries, confidence, note, other]
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public reports from government agencies or established CTI vendors. One URL per line.
+    validations:
+      required: true

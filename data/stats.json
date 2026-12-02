@@ -1,0 +1,306 @@
+{
+  "name": "ATT&CK Groups Enriched",
+  "dataset_version": "1.0.0",
+  "attack_version": "20.1",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "name": "HC IntelLab",
+    "url": "https://hellocyberlab.io"
+  },
+  "homepage": "https://github.com/hellocyberlab/attack-groups-enriched",
+  "groups": 182,
+  "curated": 182,
+  "missing": [],
+  "attributed": 110,
+  "by_origin": [
+    [
+      "Not attributed",
+      72
+    ],
+    [
+      "China",
+      50
+    ],
+    [
+      "Iran",
+      21
+    ],
+    [
+      "Russia",
+      13
+    ],
+    [
+      "North Korea",
+      8
+    ],
+    [
+      "Lebanon",
+      3
+    ],
+    [
+      "Pakistan",
+      3
+    ],
+    [
+      "India",
+      2
+    ],
+    [
+      "Palestinian Territories",
+      2
+    ],
+    [
+      "South Korea",
+      2
+    ],
+    [
+      "Brazil",
+      1
+    ],
+    [
+      "Nigeria",
+      1
+    ],
+    [
+      "Türkiye",
+      1
+    ],
+    [
+      "United Arab Emirates",
+      1
+    ],
+    [
+      "United States",
+      1
+    ],
+    [
+      "Vietnam",
+      1
+    ]
+  ],
+  "by_primary_motivation": [
+    [
+      "Espionage",
+      115
+    ],
+    [
+      "Financial Gain",
+      50
+    ],
+    [
+      "Sabotage",
+      7
+    ],
+    [
+      "Surveillance",
+      7
+    ],
+    [
+      "Unknown",
+      2
+    ],
+    [
+      "Intellectual Property Theft",
+      1
+    ]
+  ],
+  "by_industry": [
+    [
+      "Government",
+      92
+    ],
+    [
+      "Defense",
+      59
+    ],
+    [
+      "Technology",
+      50
+    ],
+    [
+      "Financial Services",
+      44
+    ],
+    [
+      "Telecommunications",
+      38
+    ],
+    [
+      "Manufacturing",
+      32
+    ],
+    [
+      "Education",
+      27
+    ],
+    [
+      "Media",
+      27
+    ],
+    [
+      "Healthcare",
+      26
+    ],
+    [
+      "Energy",
+      24
+    ],
+    [
+      "Diplomatic",
+      22
+    ],
+    [
+      "Individuals",
+      21
+    ],
+    [
+      "Non-Profit",
+      18
+    ],
+    [
+      "Aerospace",
+      15
+    ],
+    [
+      "Critical Infrastructure",
+      13
+    ],
+    [
+      "Research",
+      12
+    ],
+    [
+      "Transportation",
+      12
+    ],
+    [
+      "Aviation",
+      10
+    ],
+    [
+      "Think Tanks",
+      10
+    ],
+    [
+      "Gaming",
+      9
+    ],
+    [
+      "Hospitality",
+      9
+    ],
+    [
+      "Pharmaceuticals",
+      8
+    ],
+    [
+      "Retail",
+      8
+    ],
+    [
+      "Utilities",
+      8
+    ],
+    [
+      "Legal",
+      7
+    ],
+    [
+      "Oil and Gas",
+      7
+    ],
+    [
+      "Political Organizations",
+      7
+    ],
+    [
+      "Cryptocurrency",
+      6
+    ],
+    [
+      "Industrial Control Systems",
+      4
+    ],
+    [
+      "Agriculture",
+      3
+    ],
+    [
+      "Automotive",
+      3
+    ],
+    [
+      "Construction",
+      3
+    ],
+    [
+      "Maritime",
+      3
+    ]
+  ],
+  "by_region": [
+    [
+      "North America",
+      66
+    ],
+    [
+      "Western Europe",
+      49
+    ],
+    [
+      "Middle East",
+      45
+    ],
+    [
+      "East Asia",
+      39
+    ],
+    [
+      "Global",
+      38
+    ],
+    [
+      "Eastern Europe",
+      29
+    ],
+    [
+      "South Asia",
+      23
+    ],
+    [
+      "Southeast Asia",
+      22
+    ],
+    [
+      "Africa",
+      11
+    ],
+    [
+      "Latin America",
+      9
+    ],
+    [
+      "Central Asia",
+      7
+    ],
+    [
+      "Oceania",
+      7
+    ]
+  ],
+  "by_confidence": [
+    [
+      "high",
+      93
+    ],
+    [
+      "medium",
+      74
+    ],
+    [
+      "low",
+      15
+    ]
+  ],
+  "stale_curation": []
+}

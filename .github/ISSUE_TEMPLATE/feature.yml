@@ -1,0 +1,10 @@
+name: Idea or new field
+description: Suggest a new field, format or vocabulary value
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and what would you use it for?
+    validations:
+      required: true
