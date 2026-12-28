@@ -38,7 +38,7 @@ and which techniques do they share?"* with a single query.
 ## At a glance
 
 <!-- stats:start -->
-**182 of 182** active groups curated (ATT&CK 20.1) · **110** with an attributed origin · confidence: 93 high, 74 medium, 15 low
+**182 of 183** active groups curated (ATT&CK 20.2) · **110** with an attributed origin · confidence: 93 high, 74 medium, 15 low
 
 <table><tr><td valign="top">
 

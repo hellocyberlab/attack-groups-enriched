@@ -1,7 +1,7 @@
 {
   "name": "ATT&CK Groups Enriched",
   "dataset_version": "1.0.0",
-  "attack_version": "20.1",
+  "attack_version": "20.2",
   "license": "CC-BY-4.0",
   "publisher": {
     "name": "HC IntelLab",
@@ -15969,11 +15969,16 @@
       "id": "G1027",
       "name": "CyberAv3ngers",
       "aliases": [
-        "Soldiers of Soloman"
+        "HYDRO KITTEN",
+        "Soldiers of Solomon",
+        "Storm-0784",
+        "TGR-STA-1128",
+        "UNC5691"
       ],
       "url": "https://attack.mitre.org/groups/G1027",
       "stix_id": "intrusion-set--a07a367a-146c-45a8-a830-d3d337b9befa",
       "domains": [
+        "enterprise-attack",
         "ics-attack"
       ],
       "curated": true,
@@ -16021,34 +16026,38 @@
           "title": "MITRE ATT&CK G1027"
         },
         {
+          "url": "https://blog.checkpoint.com/security/from-water-systems-to-supermarket-refrigerators-inside-shahid-kaveh-and-cyberav3ngers-ot-attacks/",
+          "title": "Check Point Shahid Kaveh November 2026"
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+          "title": "CISA-AA26-097A"
+        },
+        {
           "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a",
           "title": "CISA AA23-335A IRGC-Affiliated December 2023"
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/alerts/2023/11/28/exploitation-unitronics-plcs-used-water-and-wastewater-systems",
+          "title": "CISA Unitronics November 2023"
+        },
+        {
+          "url": "https://home.treasury.gov/news/press-releases/jy2072",
+          "title": "Treasury JY2072 February 2024"
+        },
+        {
+          "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+          "title": "Palo Alto CyberAv3ngers NOV 2026"
         }
       ],
       "attack": {
-        "techniques_count": 17,
+        "techniques_count": 1,
         "techniques": [
-          "T0826",
-          "T0827",
-          "T0829",
-          "T0838",
-          "T0843",
-          "T0845",
-          "T0871",
-          "T0879",
-          "T0880",
-          "T0883",
-          "T0885",
-          "T0886",
-          "T0889",
-          "T0892",
-          "T1692.001",
-          "T1694.001",
-          "T1695"
+          "T1491"
         ],
         "software": [],
         "created": "2024-03-25T19:57:07.829Z",
-        "modified": "2026-10-07T13:46:33.122Z"
+        "modified": "2026-12-23T17:15:00.211Z"
       }
     },
     {
@@ -19166,6 +19175,82 @@
         ],
         "created": "2026-10-01T14:35:26.754Z",
         "modified": "2026-10-05T14:45:56.927Z"
+      }
+    },
+    {
+      "id": "G1060",
+      "name": "VAPOR PANDA",
+      "aliases": [],
+      "url": "https://attack.mitre.org/groups/G1060",
+      "stix_id": "intrusion-set--bd221618-63ec-48b4-b9fd-b7515e4b1b5c",
+      "domains": [
+        "enterprise-attack"
+      ],
+      "curated": false,
+      "origin": null,
+      "motivations": [],
+      "targeted_regions": [],
+      "targeted_countries": [],
+      "targeted_industries": [],
+      "confidence": null,
+      "note": null,
+      "sources": [
+        {
+          "url": "https://attack.mitre.org/groups/G1060",
+          "title": "MITRE ATT&CK G1060"
+        },
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+          "title": "CrowdStrike_VAPORPANDANew_Dec2026"
+        },
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+          "title": "CrowdStrike_VAPORPANDA_Oct2026"
+        }
+      ],
+      "attack": {
+        "techniques_count": 33,
+        "techniques": [
+          "T1003",
+          "T1036.005",
+          "T1046",
+          "T1057",
+          "T1078",
+          "T1083",
+          "T1098",
+          "T1105",
+          "T1110.003",
+          "T1114",
+          "T1190",
+          "T1210",
+          "T1212",
+          "T1505.003",
+          "T1518.001",
+          "T1550.001",
+          "T1552.001",
+          "T1552.004",
+          "T1552.005",
+          "T1555",
+          "T1558.001",
+          "T1566.002",
+          "T1572",
+          "T1587.001",
+          "T1588.006",
+          "T1588.007",
+          "T1589.001",
+          "T1592",
+          "T1598",
+          "T1608",
+          "T1608.001",
+          "T1609",
+          "T1699"
+        ],
+        "software": [
+          "Cobalt Strike",
+          "Tasklist"
+        ],
+        "created": "2026-12-18T19:14:33.624Z",
+        "modified": "2026-12-22T03:07:10.280Z"
       }
     }
   ],
