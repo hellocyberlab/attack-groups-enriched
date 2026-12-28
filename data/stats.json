@@ -1,16 +1,18 @@
 {
   "name": "ATT&CK Groups Enriched",
   "dataset_version": "1.0.0",
-  "attack_version": "20.1",
+  "attack_version": "20.2",
   "license": "CC-BY-4.0",
   "publisher": {
     "name": "HC IntelLab",
     "url": "https://hellocyberlab.io"
   },
   "homepage": "https://github.com/hellocyberlab/attack-groups-enriched",
-  "groups": 182,
+  "groups": 183,
   "curated": 182,
-  "missing": [],
+  "missing": [
+    "G1060"
+  ],
   "attributed": 110,
   "by_origin": [
     [
